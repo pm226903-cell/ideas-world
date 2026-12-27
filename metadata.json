@@ -1,0 +1,6 @@
+{
+  "name": "IDEAS WORLD",
+  "description": "Global ideas community platform — Think it. Make it. Share it.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
